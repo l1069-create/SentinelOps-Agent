@@ -1,0 +1,7 @@
+langchain
+langchain-openai
+langgraph
+docker
+python-dotenv
+pygithub
+python-telegram-bot
